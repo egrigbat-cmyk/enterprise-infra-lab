@@ -1,6 +1,6 @@
-#Enterprise Network Infrastructure & Linux Security
+# Enterprise Network Infrastructure & Linux Security
 
-##Overview
+## Overview
 
 A hands-on infrastructure project covering network design, network segmentation, Linux administration, and system security.
 
@@ -48,7 +48,7 @@ Implemented:
 
 Testing: Verified SSH service status, public-key authentication, and firewall configuration.
 
-##Skills Demonstrated
+## Skills Demonstrated
 
 * Network engineering and troubleshooting.
 * Cisco device configuration.
@@ -57,7 +57,7 @@ Testing: Verified SSH service status, public-key authentication, and firewall co
 * SSH security and authentication.
 * Firewall configuration.
 
-##Repository Contents
+## Repository Contents
 
 * cisco-network/ — Packet Tracer topology, configurations and screenshots.
 * linux-server/ — SSH configuration examples and screenshots.
