@@ -2,7 +2,7 @@
 
 ## Overview
 
-A hands-on infrastructure project covering network design, network segmentation, Linux administration, and system security.
+A hands on infrastructure project covering network design, network segmentation, Linux administration, and system security.
 
 The project consists of two separate implementations: a Cisco network simulation and Linux administration on Ubuntu.
 
@@ -17,7 +17,7 @@ Tools Used
 
 ## Cisco Network Design
 
-Designed a small-office network with three VLANs:
+Designed a small office network with three VLANs:
 
 VLAN	Department	Subnet
 10	Employees	192.168.10.0/24
@@ -31,7 +31,7 @@ Implemented:
 * DHCP configuration.
 * Extended ACLs for Guest network isolation.
 
-Testing: Verified inter-VLAN connectivity and confirmed that Guest traffic was blocked from Employee and IT networks.
+Testing: Verified inter VLAN connectivity and confirmed that Guest traffic was blocked from Employee and IT networks.
 
 ## Linux Administration & SSH Hardening
 
@@ -59,7 +59,7 @@ Testing: Verified SSH service status, public-key authentication, and firewall co
 
 ## Repository Contents
 
-* cisco-network/ — Packet Tracer topology, configurations and screenshots.
-* linux-server/ — SSH configuration examples and screenshots.
+* cisco-network/ Packet Tracer topology, configurations and screenshots.
+* linux-server/ SSH configuration examples and screenshots.
 
 Note: The Cisco network was simulated in Packet Tracer. Linux administration was performed separately on a physical Ubuntu environment; the two were not physically interconnected.
