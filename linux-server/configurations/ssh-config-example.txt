@@ -1,0 +1,20 @@
+permitrootlogin no
+passwordauthentication no
+
+
+# OpenSSH Server Security Configuration
+
+# Prevent direct root login over SSH
+PermitRootLogin no
+
+# Disable password-based SSH authentication
+PasswordAuthentication no
+
+
+Authentication method: SSH public-key authentication (Ed25519)
+
+Verification:
+- SSH service running and enabled.
+- Public-key login tested successfully.
+- Password authentication disabled.
+- Root login disabled.
